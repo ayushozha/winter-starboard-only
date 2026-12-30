@@ -1,0 +1,17 @@
+{
+  "name": "winter-starboard-only",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Your boat can’t turn left. Sail past the reefs and find another way into the lighthouse harbor.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/starboard-only/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/starboard-only/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py starboard-only"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
